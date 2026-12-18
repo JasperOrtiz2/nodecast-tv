@@ -386,3 +386,10 @@ Under the condition that:
 -   You license any derivative works under the same GPL-3.0 license
 
 See the [LICENSE](LICENSE) file for details.
+
+
+## Usage Notes
+All materials are shared for learning reference.
+Please respect copyright of original works.
+Open an issue if you find invalid content.
+⭐ Thanks for your support.
